@@ -1,0 +1,41 @@
+ *{
+      background-color:rgb(25, 25, 25);
+      color:white;
+      font-family:Arial;
+     }
+    .topic{
+      font-size:36px;
+      font-weight:bold;
+    }
+    button{
+      border:none;
+    }
+    .emoji{
+      background-color: transparent;
+      height:80px;
+      width:80px;
+      padding: 40px;
+      border-radius:120px;
+      border:2px solid white;
+    }
+    .result{
+      font-size:30px;
+      font-weight:bold;
+      margin-top:50px;
+    }
+    .move{
+      font-size:24px;
+      
+    }
+    .emojin{
+      height:80px;
+    }
+    .score{
+      font-size:22px;
+    }
+    .resetbutton{
+      background-color: white;
+      color:black;
+      padding:10px 20px;
+      font-size:18px;
+    }
